@@ -1,0 +1,1 @@
+experiment,optimizer,learning_rate,epoch,train_loss,train_accuracy,test_loss,test_accuracy,epoch_time_seconds
