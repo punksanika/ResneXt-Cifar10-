@@ -1,3 +1,7 @@
 experiment,optimizer,learning_rate,epochs,final_train_accuracy,final_test_accuracy,best_test_accuracy,best_epoch,final_train_loss,final_test_loss,total_time_minutes
-SGD_lr_1e-03,SGD,0.001,10,29.34,30.37,30.37,10,1.922432,1.884902,9.5
-SGD_lr_1e-05,SGD,1e-05,10,10.578,11.0,11.0,10,2.354507,2.349079,9.5
+SGD_lr_1e-03,SGD,0.001,75,49.07,39.67,48.56,73,1.40006,1.729041,73.6
+SGD_momentum_lr_1e-03,SGD_momentum,0.001,75,70.2,60.16,67.79,73,0.842287,1.226845,76.7
+Adam_lr_1e-03,Adam,0.001,75,79.474,73.23,75.55,58,0.587138,0.792,75.4
+SGD_lr_1e-05,SGD,1e-05,75,14.36,15.87,15.87,75,2.27088,2.263354,73.6
+SGD_momentum_lr_1e-05,SGD_momentum,1e-05,75,27.842,29.01,29.01,75,1.971959,1.945232,76.7
+Adam_lr_1e-05,Adam,1e-05,75,52.52,52.24,52.24,75,1.339644,1.336535,75.4

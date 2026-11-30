@@ -6,4 +6,3 @@ cifar10/
 # old checkpoints from earlier test runs
 /*.pth
 results/checkpoints/*_last.pth
-results/logs/*.log

@@ -67,6 +67,25 @@ Training resumes automatically if interrupted (`results/checkpoints/<name>_last.
 - `results/plots/`: train/test accuracy and loss curves for all 6 experiments
 - `results/checkpoints/<experiment>_final.pth`: trained models
 
-## Results
+## Results (75 epochs)
 
-See `results/summary.md` and `results/plots/` (filled in after training).
+| Optimizer | LR | Epochs | Final Train Acc (%) | Final Test Acc (%) | Best Test Acc (%) (epoch) | Final Test Loss |
+|---|---|---|---|---|---|---|
+| SGD | 0.001 | 75 | 49.07 | 39.67 | 48.56 (73) | 1.7290 |
+| SGD_momentum | 0.001 | 75 | 70.20 | 60.16 | 67.79 (73) | 1.2268 |
+| Adam | 0.001 | 75 | 79.47 | 73.23 | 75.55 (58) | 0.7920 |
+| SGD | 1e-05 | 75 | 14.36 | 15.87 | 15.87 (75) | 2.2634 |
+| SGD_momentum | 1e-05 | 75 | 27.84 | 29.01 | 29.01 (75) | 1.9452 |
+| Adam | 1e-05 | 75 | 52.52 | 52.24 | 52.24 (75) | 1.3365 |
+
+![Test accuracy](results/plots/test_accuracy.png)
+![Training accuracy](results/plots/train_accuracy.png)
+![Training loss](results/plots/train_loss.png)
+![Test loss](results/plots/test_loss.png)
+
+**Observations**
+- **Adam at lr 1e-3** gave the best test accuracy (73.2% final, 75.6% best).
+- **Momentum helps SGD a lot:** at lr 1e-3, SGD with momentum reached 60.2% vs 39.7% for plain SGD.
+- **lr 1e-5 is too small for 75 epochs:** all three optimizers learn slowly (SGD 15.9%, SGD with momentum 29.0%, Adam 52.2%) and are still improving at the last epoch.
+- Because Adam adapts its step size per parameter, it is the least affected by the small learning rate.
+- At lr 1e-3 the test accuracy fluctuates between epochs (a constant learning rate, no schedule), so the best epoch is reported as well as the final one.

@@ -1,0 +1,253 @@
+Using device: mps
+Loading CIFAR-10 from ImageFolder into memory...
+Loaded 50000 train / 10000 test images in 7.2s
+
+======================================================================
+Experiment: SGD_lr_1e-03  (optimizer=SGD, lr=0.001)
+======================================================================
+[SGD_lr_1e-03] Epoch [1/60] | Train Loss: 2.2979 | Train Acc: 12.62% | Test Loss: 2.2471 | Test Acc: 17.78% | 56.1s
+[SGD_lr_1e-03] Epoch [2/60] | Train Loss: 2.2274 | Train Acc: 18.81% | Test Loss: 2.1779 | Test Acc: 21.34% | 56.2s
+[SGD_lr_1e-03] Epoch [3/60] | Train Loss: 2.1700 | Train Acc: 21.59% | Test Loss: 2.1141 | Test Acc: 23.70% | 55.7s
+[SGD_lr_1e-03] Epoch [4/60] | Train Loss: 2.1161 | Train Acc: 23.42% | Test Loss: 2.0607 | Test Acc: 24.85% | 56.2s
+[SGD_lr_1e-03] Epoch [5/60] | Train Loss: 2.0703 | Train Acc: 25.05% | Test Loss: 2.0216 | Test Acc: 26.95% | 55.4s
+[SGD_lr_1e-03] Epoch [6/60] | Train Loss: 2.0325 | Train Acc: 26.10% | Test Loss: 1.9876 | Test Acc: 27.68% | 55.6s
+[SGD_lr_1e-03] Epoch [7/60] | Train Loss: 2.0007 | Train Acc: 27.25% | Test Loss: 1.9615 | Test Acc: 28.09% | 56.3s
+[SGD_lr_1e-03] Epoch [8/60] | Train Loss: 1.9733 | Train Acc: 27.79% | Test Loss: 1.9354 | Test Acc: 28.64% | 57.9s
+[SGD_lr_1e-03] Epoch [9/60] | Train Loss: 1.9468 | Train Acc: 28.70% | Test Loss: 1.9124 | Test Acc: 29.33% | 58.5s
+[SGD_lr_1e-03] Epoch [10/60] | Train Loss: 1.9224 | Train Acc: 29.34% | Test Loss: 1.8849 | Test Acc: 30.37% | 59.4s
+Using device: mps
+Loading CIFAR-10 from ImageFolder into memory...
+Loaded 50000 train / 10000 test images in 8.2s
+
+======================================================================
+Experiment: SGD_lr_1e-03  (optimizer=SGD, lr=0.001)
+======================================================================
+Resuming from epoch 11
+[SGD_lr_1e-03] Epoch [11/75] | Train Loss: 1.9018 | Train Acc: 29.95% | Test Loss: 1.8699 | Test Acc: 30.72% | 58.7s
+[SGD_lr_1e-03] Epoch [12/75] | Train Loss: 1.8797 | Train Acc: 30.50% | Test Loss: 1.8454 | Test Acc: 31.53% | 60.4s
+[SGD_lr_1e-03] Epoch [13/75] | Train Loss: 1.8604 | Train Acc: 31.05% | Test Loss: 1.8282 | Test Acc: 32.15% | 62.2s
+[SGD_lr_1e-03] Epoch [14/75] | Train Loss: 1.8414 | Train Acc: 31.74% | Test Loss: 1.8088 | Test Acc: 32.70% | 60.0s
+[SGD_lr_1e-03] Epoch [15/75] | Train Loss: 1.8258 | Train Acc: 32.02% | Test Loss: 1.8034 | Test Acc: 32.94% | 57.4s
+[SGD_lr_1e-03] Epoch [16/75] | Train Loss: 1.8106 | Train Acc: 32.53% | Test Loss: 1.7816 | Test Acc: 33.34% | 56.4s
+[SGD_lr_1e-03] Epoch [17/75] | Train Loss: 1.7964 | Train Acc: 33.41% | Test Loss: 1.7754 | Test Acc: 33.08% | 56.6s
+[SGD_lr_1e-03] Epoch [18/75] | Train Loss: 1.7842 | Train Acc: 33.58% | Test Loss: 1.7587 | Test Acc: 34.11% | 56.7s
+[SGD_lr_1e-03] Epoch [19/75] | Train Loss: 1.7700 | Train Acc: 33.81% | Test Loss: 1.7402 | Test Acc: 34.81% | 56.8s
+[SGD_lr_1e-03] Epoch [20/75] | Train Loss: 1.7573 | Train Acc: 34.22% | Test Loss: 1.7328 | Test Acc: 34.80% | 56.7s
+[SGD_lr_1e-03] Epoch [21/75] | Train Loss: 1.7463 | Train Acc: 34.92% | Test Loss: 1.7169 | Test Acc: 35.25% | 57.0s
+[SGD_lr_1e-03] Epoch [22/75] | Train Loss: 1.7345 | Train Acc: 35.05% | Test Loss: 1.7079 | Test Acc: 35.24% | 56.7s
+[SGD_lr_1e-03] Epoch [23/75] | Train Loss: 1.7217 | Train Acc: 35.80% | Test Loss: 1.7018 | Test Acc: 36.15% | 56.9s
+[SGD_lr_1e-03] Epoch [24/75] | Train Loss: 1.7133 | Train Acc: 35.97% | Test Loss: 1.6990 | Test Acc: 36.12% | 57.5s
+[SGD_lr_1e-03] Epoch [25/75] | Train Loss: 1.7030 | Train Acc: 36.42% | Test Loss: 1.6802 | Test Acc: 36.53% | 58.6s
+[SGD_lr_1e-03] Epoch [26/75] | Train Loss: 1.6944 | Train Acc: 36.72% | Test Loss: 1.6637 | Test Acc: 37.43% | 58.5s
+[SGD_lr_1e-03] Epoch [27/75] | Train Loss: 1.6832 | Train Acc: 36.99% | Test Loss: 1.6918 | Test Acc: 36.06% | 57.7s
+[SGD_lr_1e-03] Epoch [28/75] | Train Loss: 1.6759 | Train Acc: 37.44% | Test Loss: 1.6515 | Test Acc: 37.38% | 57.6s
+[SGD_lr_1e-03] Epoch [29/75] | Train Loss: 1.6641 | Train Acc: 37.50% | Test Loss: 1.6683 | Test Acc: 36.62% | 57.7s
+[SGD_lr_1e-03] Epoch [30/75] | Train Loss: 1.6601 | Train Acc: 37.95% | Test Loss: 1.6677 | Test Acc: 36.94% | 57.7s
+[SGD_lr_1e-03] Epoch [31/75] | Train Loss: 1.6513 | Train Acc: 38.26% | Test Loss: 1.6336 | Test Acc: 37.85% | 57.4s
+[SGD_lr_1e-03] Epoch [32/75] | Train Loss: 1.6420 | Train Acc: 38.46% | Test Loss: 1.6171 | Test Acc: 38.46% | 61.6s
+[SGD_lr_1e-03] Epoch [33/75] | Train Loss: 1.6352 | Train Acc: 38.82% | Test Loss: 1.6117 | Test Acc: 38.96% | 58.7s
+[SGD_lr_1e-03] Epoch [34/75] | Train Loss: 1.6270 | Train Acc: 39.13% | Test Loss: 1.6070 | Test Acc: 38.82% | 58.2s
+[SGD_lr_1e-03] Epoch [35/75] | Train Loss: 1.6207 | Train Acc: 39.47% | Test Loss: 1.6266 | Test Acc: 38.60% | 57.9s
+[SGD_lr_1e-03] Epoch [36/75] | Train Loss: 1.6135 | Train Acc: 39.64% | Test Loss: 1.6011 | Test Acc: 39.15% | 58.6s
+[SGD_lr_1e-03] Epoch [37/75] | Train Loss: 1.6080 | Train Acc: 39.81% | Test Loss: 1.6198 | Test Acc: 38.33% | 58.4s
+[SGD_lr_1e-03] Epoch [38/75] | Train Loss: 1.6008 | Train Acc: 40.14% | Test Loss: 1.6045 | Test Acc: 39.35% | 58.3s
+[SGD_lr_1e-03] Epoch [39/75] | Train Loss: 1.5940 | Train Acc: 40.69% | Test Loss: 1.5859 | Test Acc: 39.58% | 58.6s
+[SGD_lr_1e-03] Epoch [40/75] | Train Loss: 1.5866 | Train Acc: 40.67% | Test Loss: 1.5748 | Test Acc: 40.07% | 58.4s
+[SGD_lr_1e-03] Epoch [41/75] | Train Loss: 1.5787 | Train Acc: 41.16% | Test Loss: 1.5676 | Test Acc: 40.44% | 58.1s
+[SGD_lr_1e-03] Epoch [42/75] | Train Loss: 1.5715 | Train Acc: 41.31% | Test Loss: 1.5660 | Test Acc: 41.05% | 58.3s
+[SGD_lr_1e-03] Epoch [43/75] | Train Loss: 1.5646 | Train Acc: 41.58% | Test Loss: 1.5785 | Test Acc: 40.55% | 58.9s
+[SGD_lr_1e-03] Epoch [44/75] | Train Loss: 1.5583 | Train Acc: 41.90% | Test Loss: 1.5872 | Test Acc: 39.36% | 59.2s
+[SGD_lr_1e-03] Epoch [45/75] | Train Loss: 1.5519 | Train Acc: 42.23% | Test Loss: 1.5869 | Test Acc: 39.66% | 58.3s
+[SGD_lr_1e-03] Epoch [46/75] | Train Loss: 1.5458 | Train Acc: 42.56% | Test Loss: 1.5372 | Test Acc: 42.05% | 58.2s
+[SGD_lr_1e-03] Epoch [47/75] | Train Loss: 1.5409 | Train Acc: 42.81% | Test Loss: 1.5341 | Test Acc: 41.99% | 58.1s
+[SGD_lr_1e-03] Epoch [48/75] | Train Loss: 1.5365 | Train Acc: 43.09% | Test Loss: 1.5376 | Test Acc: 42.08% | 58.0s
+[SGD_lr_1e-03] Epoch [49/75] | Train Loss: 1.5289 | Train Acc: 43.39% | Test Loss: 1.5164 | Test Acc: 43.13% | 58.5s
+[SGD_lr_1e-03] Epoch [50/75] | Train Loss: 1.5215 | Train Acc: 43.48% | Test Loss: 1.6164 | Test Acc: 38.58% | 58.0s
+[SGD_lr_1e-03] Epoch [51/75] | Train Loss: 1.5174 | Train Acc: 43.76% | Test Loss: 1.5354 | Test Acc: 42.61% | 58.4s
+[SGD_lr_1e-03] Epoch [52/75] | Train Loss: 1.5105 | Train Acc: 44.18% | Test Loss: 1.5274 | Test Acc: 43.45% | 58.9s
+[SGD_lr_1e-03] Epoch [53/75] | Train Loss: 1.5082 | Train Acc: 44.18% | Test Loss: 1.5441 | Test Acc: 43.11% | 58.9s
+[SGD_lr_1e-03] Epoch [54/75] | Train Loss: 1.5006 | Train Acc: 44.69% | Test Loss: 1.5669 | Test Acc: 42.69% | 58.7s
+[SGD_lr_1e-03] Epoch [55/75] | Train Loss: 1.4957 | Train Acc: 44.77% | Test Loss: 1.4895 | Test Acc: 44.52% | 58.4s
+[SGD_lr_1e-03] Epoch [56/75] | Train Loss: 1.4906 | Train Acc: 45.16% | Test Loss: 1.4923 | Test Acc: 44.12% | 58.2s
+[SGD_lr_1e-03] Epoch [57/75] | Train Loss: 1.4822 | Train Acc: 45.40% | Test Loss: 1.4776 | Test Acc: 45.11% | 58.2s
+[SGD_lr_1e-03] Epoch [58/75] | Train Loss: 1.4776 | Train Acc: 45.63% | Test Loss: 1.6503 | Test Acc: 38.98% | 58.1s
+[SGD_lr_1e-03] Epoch [59/75] | Train Loss: 1.4743 | Train Acc: 45.88% | Test Loss: 1.4803 | Test Acc: 44.82% | 58.5s
+[SGD_lr_1e-03] Epoch [60/75] | Train Loss: 1.4681 | Train Acc: 45.97% | Test Loss: 1.5089 | Test Acc: 44.80% | 60.0s
+[SGD_lr_1e-03] Epoch [61/75] | Train Loss: 1.4656 | Train Acc: 46.25% | Test Loss: 1.4576 | Test Acc: 46.12% | 61.1s
+[SGD_lr_1e-03] Epoch [62/75] | Train Loss: 1.4553 | Train Acc: 46.57% | Test Loss: 1.4605 | Test Acc: 46.38% | 61.5s
+[SGD_lr_1e-03] Epoch [63/75] | Train Loss: 1.4550 | Train Acc: 46.80% | Test Loss: 1.4749 | Test Acc: 45.60% | 61.2s
+[SGD_lr_1e-03] Epoch [64/75] | Train Loss: 1.4482 | Train Acc: 47.09% | Test Loss: 1.4485 | Test Acc: 46.90% | 61.2s
+[SGD_lr_1e-03] Epoch [65/75] | Train Loss: 1.4433 | Train Acc: 47.20% | Test Loss: 1.4755 | Test Acc: 45.86% | 61.2s
+[SGD_lr_1e-03] Epoch [66/75] | Train Loss: 1.4379 | Train Acc: 47.40% | Test Loss: 1.4874 | Test Acc: 45.05% | 62.8s
+[SGD_lr_1e-03] Epoch [67/75] | Train Loss: 1.4348 | Train Acc: 47.60% | Test Loss: 1.4333 | Test Acc: 47.35% | 63.1s
+[SGD_lr_1e-03] Epoch [68/75] | Train Loss: 1.4288 | Train Acc: 47.82% | Test Loss: 1.4287 | Test Acc: 47.45% | 62.9s
+[SGD_lr_1e-03] Epoch [69/75] | Train Loss: 1.4254 | Train Acc: 48.10% | Test Loss: 1.4542 | Test Acc: 46.98% | 62.7s
+[SGD_lr_1e-03] Epoch [70/75] | Train Loss: 1.4198 | Train Acc: 48.43% | Test Loss: 1.7156 | Test Acc: 39.79% | 62.6s
+[SGD_lr_1e-03] Epoch [71/75] | Train Loss: 1.4190 | Train Acc: 48.30% | Test Loss: 1.4374 | Test Acc: 47.23% | 62.9s
+[SGD_lr_1e-03] Epoch [72/75] | Train Loss: 1.4104 | Train Acc: 48.67% | Test Loss: 1.5185 | Test Acc: 44.86% | 62.7s
+[SGD_lr_1e-03] Epoch [73/75] | Train Loss: 1.4098 | Train Acc: 48.43% | Test Loss: 1.4142 | Test Acc: 48.56% | 62.5s
+[SGD_lr_1e-03] Epoch [74/75] | Train Loss: 1.4028 | Train Acc: 48.91% | Test Loss: 1.4395 | Test Acc: 47.38% | 62.8s
+[SGD_lr_1e-03] Epoch [75/75] | Train Loss: 1.4001 | Train Acc: 49.07% | Test Loss: 1.7290 | Test Acc: 39.67% | 62.5s
+Saved results/checkpoints/SGD_lr_1e-03_final.pth
+
+======================================================================
+Experiment: SGD_momentum_lr_1e-03  (optimizer=SGD_momentum, lr=0.001)
+======================================================================
+[SGD_momentum_lr_1e-03] Epoch [1/75] | Train Loss: 2.0947 | Train Acc: 22.92% | Test Loss: 1.9102 | Test Acc: 28.39% | 62.7s
+[SGD_momentum_lr_1e-03] Epoch [2/75] | Train Loss: 1.8437 | Train Acc: 31.10% | Test Loss: 1.7662 | Test Acc: 33.62% | 61.7s
+[SGD_momentum_lr_1e-03] Epoch [3/75] | Train Loss: 1.7294 | Train Acc: 34.93% | Test Loss: 1.6916 | Test Acc: 35.61% | 64.1s
+[SGD_momentum_lr_1e-03] Epoch [4/75] | Train Loss: 1.6482 | Train Acc: 38.03% | Test Loss: 1.6717 | Test Acc: 38.23% | 64.2s
+[SGD_momentum_lr_1e-03] Epoch [5/75] | Train Loss: 1.5894 | Train Acc: 40.40% | Test Loss: 1.5821 | Test Acc: 40.75% | 64.6s
+[SGD_momentum_lr_1e-03] Epoch [6/75] | Train Loss: 1.5398 | Train Acc: 42.77% | Test Loss: 1.6606 | Test Acc: 39.12% | 64.1s
+[SGD_momentum_lr_1e-03] Epoch [7/75] | Train Loss: 1.4914 | Train Acc: 44.99% | Test Loss: 1.5357 | Test Acc: 44.21% | 64.3s
+[SGD_momentum_lr_1e-03] Epoch [8/75] | Train Loss: 1.4520 | Train Acc: 46.72% | Test Loss: 1.5844 | Test Acc: 43.12% | 64.0s
+[SGD_momentum_lr_1e-03] Epoch [9/75] | Train Loss: 1.4158 | Train Acc: 48.31% | Test Loss: 1.9393 | Test Acc: 35.75% | 64.3s
+[SGD_momentum_lr_1e-03] Epoch [10/75] | Train Loss: 1.3858 | Train Acc: 49.78% | Test Loss: 1.4909 | Test Acc: 45.46% | 65.3s
+[SGD_momentum_lr_1e-03] Epoch [11/75] | Train Loss: 1.3587 | Train Acc: 50.64% | Test Loss: 1.4320 | Test Acc: 48.55% | 66.9s
+[SGD_momentum_lr_1e-03] Epoch [12/75] | Train Loss: 1.3375 | Train Acc: 51.78% | Test Loss: 1.7133 | Test Acc: 42.70% | 66.5s
+[SGD_momentum_lr_1e-03] Epoch [13/75] | Train Loss: 1.3123 | Train Acc: 52.76% | Test Loss: 1.3371 | Test Acc: 51.92% | 65.0s
+[SGD_momentum_lr_1e-03] Epoch [14/75] | Train Loss: 1.2920 | Train Acc: 53.81% | Test Loss: 1.3396 | Test Acc: 51.16% | 64.4s
+[SGD_momentum_lr_1e-03] Epoch [15/75] | Train Loss: 1.2771 | Train Acc: 54.27% | Test Loss: 1.3685 | Test Acc: 50.97% | 64.6s
+[SGD_momentum_lr_1e-03] Epoch [16/75] | Train Loss: 1.2568 | Train Acc: 54.99% | Test Loss: 1.2726 | Test Acc: 53.95% | 65.9s
+[SGD_momentum_lr_1e-03] Epoch [17/75] | Train Loss: 1.2321 | Train Acc: 55.94% | Test Loss: 1.6097 | Test Acc: 45.01% | 61.5s
+[SGD_momentum_lr_1e-03] Epoch [18/75] | Train Loss: 1.2197 | Train Acc: 56.43% | Test Loss: 1.4348 | Test Acc: 49.68% | 58.0s
+[SGD_momentum_lr_1e-03] Epoch [19/75] | Train Loss: 1.2004 | Train Acc: 56.98% | Test Loss: 1.4155 | Test Acc: 49.29% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [20/75] | Train Loss: 1.1852 | Train Acc: 57.84% | Test Loss: 1.3466 | Test Acc: 52.60% | 57.9s
+[SGD_momentum_lr_1e-03] Epoch [21/75] | Train Loss: 1.1710 | Train Acc: 58.24% | Test Loss: 1.1974 | Test Acc: 56.92% | 58.0s
+[SGD_momentum_lr_1e-03] Epoch [22/75] | Train Loss: 1.1579 | Train Acc: 58.80% | Test Loss: 1.2994 | Test Acc: 54.09% | 58.0s
+[SGD_momentum_lr_1e-03] Epoch [23/75] | Train Loss: 1.1425 | Train Acc: 59.35% | Test Loss: 1.3380 | Test Acc: 53.84% | 59.0s
+[SGD_momentum_lr_1e-03] Epoch [24/75] | Train Loss: 1.1325 | Train Acc: 59.37% | Test Loss: 1.2464 | Test Acc: 56.19% | 58.0s
+[SGD_momentum_lr_1e-03] Epoch [25/75] | Train Loss: 1.1196 | Train Acc: 60.20% | Test Loss: 1.2990 | Test Acc: 53.80% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [26/75] | Train Loss: 1.1090 | Train Acc: 60.59% | Test Loss: 1.1547 | Test Acc: 58.25% | 58.0s
+[SGD_momentum_lr_1e-03] Epoch [27/75] | Train Loss: 1.0975 | Train Acc: 60.97% | Test Loss: 1.7182 | Test Acc: 46.24% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [28/75] | Train Loss: 1.0862 | Train Acc: 61.29% | Test Loss: 1.2113 | Test Acc: 57.34% | 57.9s
+[SGD_momentum_lr_1e-03] Epoch [29/75] | Train Loss: 1.0768 | Train Acc: 61.77% | Test Loss: 1.1946 | Test Acc: 57.61% | 61.0s
+[SGD_momentum_lr_1e-03] Epoch [30/75] | Train Loss: 1.0704 | Train Acc: 61.94% | Test Loss: 1.5888 | Test Acc: 48.26% | 62.9s
+[SGD_momentum_lr_1e-03] Epoch [31/75] | Train Loss: 1.0604 | Train Acc: 62.28% | Test Loss: 1.2132 | Test Acc: 58.08% | 62.9s
+[SGD_momentum_lr_1e-03] Epoch [32/75] | Train Loss: 1.0500 | Train Acc: 62.66% | Test Loss: 1.1371 | Test Acc: 59.74% | 63.0s
+[SGD_momentum_lr_1e-03] Epoch [33/75] | Train Loss: 1.0400 | Train Acc: 63.18% | Test Loss: 1.3488 | Test Acc: 54.59% | 62.9s
+[SGD_momentum_lr_1e-03] Epoch [34/75] | Train Loss: 1.0377 | Train Acc: 63.19% | Test Loss: 1.0738 | Test Acc: 61.26% | 62.7s
+[SGD_momentum_lr_1e-03] Epoch [35/75] | Train Loss: 1.0248 | Train Acc: 63.57% | Test Loss: 1.2560 | Test Acc: 56.14% | 62.4s
+[SGD_momentum_lr_1e-03] Epoch [36/75] | Train Loss: 1.0202 | Train Acc: 63.79% | Test Loss: 1.0745 | Test Acc: 62.29% | 62.9s
+[SGD_momentum_lr_1e-03] Epoch [37/75] | Train Loss: 1.0168 | Train Acc: 63.67% | Test Loss: 1.2364 | Test Acc: 57.11% | 63.1s
+[SGD_momentum_lr_1e-03] Epoch [38/75] | Train Loss: 1.0084 | Train Acc: 64.35% | Test Loss: 1.1274 | Test Acc: 59.37% | 65.2s
+[SGD_momentum_lr_1e-03] Epoch [39/75] | Train Loss: 0.9999 | Train Acc: 64.31% | Test Loss: 1.2470 | Test Acc: 57.43% | 63.1s
+[SGD_momentum_lr_1e-03] Epoch [40/75] | Train Loss: 0.9890 | Train Acc: 64.90% | Test Loss: 1.0212 | Test Acc: 63.54% | 58.4s
+[SGD_momentum_lr_1e-03] Epoch [41/75] | Train Loss: 0.9882 | Train Acc: 64.85% | Test Loss: 1.0389 | Test Acc: 62.80% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [42/75] | Train Loss: 0.9802 | Train Acc: 65.15% | Test Loss: 1.2191 | Test Acc: 58.12% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [43/75] | Train Loss: 0.9766 | Train Acc: 65.30% | Test Loss: 1.2662 | Test Acc: 56.23% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [44/75] | Train Loss: 0.9711 | Train Acc: 65.44% | Test Loss: 1.0415 | Test Acc: 63.48% | 58.2s
+[SGD_momentum_lr_1e-03] Epoch [45/75] | Train Loss: 0.9649 | Train Acc: 65.78% | Test Loss: 1.1814 | Test Acc: 58.61% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [46/75] | Train Loss: 0.9607 | Train Acc: 65.74% | Test Loss: 1.1711 | Test Acc: 59.29% | 58.2s
+[SGD_momentum_lr_1e-03] Epoch [47/75] | Train Loss: 0.9513 | Train Acc: 66.22% | Test Loss: 1.0629 | Test Acc: 62.62% | 61.0s
+[SGD_momentum_lr_1e-03] Epoch [48/75] | Train Loss: 0.9436 | Train Acc: 66.61% | Test Loss: 1.0544 | Test Acc: 63.66% | 61.3s
+[SGD_momentum_lr_1e-03] Epoch [49/75] | Train Loss: 0.9441 | Train Acc: 66.50% | Test Loss: 1.0204 | Test Acc: 64.03% | 61.3s
+[SGD_momentum_lr_1e-03] Epoch [50/75] | Train Loss: 0.9375 | Train Acc: 66.85% | Test Loss: 0.9803 | Test Acc: 64.84% | 61.2s
+[SGD_momentum_lr_1e-03] Epoch [51/75] | Train Loss: 0.9316 | Train Acc: 66.83% | Test Loss: 1.0516 | Test Acc: 63.16% | 61.3s
+[SGD_momentum_lr_1e-03] Epoch [52/75] | Train Loss: 0.9273 | Train Acc: 67.09% | Test Loss: 1.1507 | Test Acc: 60.79% | 61.4s
+[SGD_momentum_lr_1e-03] Epoch [53/75] | Train Loss: 0.9243 | Train Acc: 67.21% | Test Loss: 1.1032 | Test Acc: 60.73% | 61.3s
+[SGD_momentum_lr_1e-03] Epoch [54/75] | Train Loss: 0.9169 | Train Acc: 67.35% | Test Loss: 1.0882 | Test Acc: 61.77% | 61.1s
+[SGD_momentum_lr_1e-03] Epoch [55/75] | Train Loss: 0.9131 | Train Acc: 67.69% | Test Loss: 0.9955 | Test Acc: 64.61% | 61.1s
+[SGD_momentum_lr_1e-03] Epoch [56/75] | Train Loss: 0.9070 | Train Acc: 67.75% | Test Loss: 1.0400 | Test Acc: 63.07% | 61.1s
+[SGD_momentum_lr_1e-03] Epoch [57/75] | Train Loss: 0.9035 | Train Acc: 68.03% | Test Loss: 1.2032 | Test Acc: 59.02% | 61.2s
+[SGD_momentum_lr_1e-03] Epoch [58/75] | Train Loss: 0.9025 | Train Acc: 67.84% | Test Loss: 0.9837 | Test Acc: 65.57% | 61.4s
+[SGD_momentum_lr_1e-03] Epoch [59/75] | Train Loss: 0.8972 | Train Acc: 68.22% | Test Loss: 1.0164 | Test Acc: 64.24% | 61.0s
+[SGD_momentum_lr_1e-03] Epoch [60/75] | Train Loss: 0.8935 | Train Acc: 68.12% | Test Loss: 1.3102 | Test Acc: 57.08% | 60.8s
+[SGD_momentum_lr_1e-03] Epoch [61/75] | Train Loss: 0.8899 | Train Acc: 68.31% | Test Loss: 1.1245 | Test Acc: 61.53% | 60.9s
+[SGD_momentum_lr_1e-03] Epoch [62/75] | Train Loss: 0.8848 | Train Acc: 68.55% | Test Loss: 1.0978 | Test Acc: 62.19% | 58.3s
+[SGD_momentum_lr_1e-03] Epoch [63/75] | Train Loss: 0.8806 | Train Acc: 68.68% | Test Loss: 1.0294 | Test Acc: 63.87% | 57.9s
+[SGD_momentum_lr_1e-03] Epoch [64/75] | Train Loss: 0.8783 | Train Acc: 68.90% | Test Loss: 0.9779 | Test Acc: 66.06% | 58.0s
+[SGD_momentum_lr_1e-03] Epoch [65/75] | Train Loss: 0.8753 | Train Acc: 69.11% | Test Loss: 1.1338 | Test Acc: 61.09% | 58.2s
+[SGD_momentum_lr_1e-03] Epoch [66/75] | Train Loss: 0.8742 | Train Acc: 69.16% | Test Loss: 1.0259 | Test Acc: 64.55% | 58.0s
+[SGD_momentum_lr_1e-03] Epoch [67/75] | Train Loss: 0.8668 | Train Acc: 69.45% | Test Loss: 1.0682 | Test Acc: 63.18% | 63.7s
+[SGD_momentum_lr_1e-03] Epoch [68/75] | Train Loss: 0.8633 | Train Acc: 69.37% | Test Loss: 1.2264 | Test Acc: 60.61% | 63.6s
+[SGD_momentum_lr_1e-03] Epoch [69/75] | Train Loss: 0.8621 | Train Acc: 69.37% | Test Loss: 0.9413 | Test Acc: 67.35% | 63.1s
+[SGD_momentum_lr_1e-03] Epoch [70/75] | Train Loss: 0.8577 | Train Acc: 69.67% | Test Loss: 1.1130 | Test Acc: 62.32% | 62.9s
+[SGD_momentum_lr_1e-03] Epoch [71/75] | Train Loss: 0.8564 | Train Acc: 69.76% | Test Loss: 1.3468 | Test Acc: 57.85% | 63.1s
+[SGD_momentum_lr_1e-03] Epoch [72/75] | Train Loss: 0.8514 | Train Acc: 69.95% | Test Loss: 0.9537 | Test Acc: 67.02% | 63.1s
+[SGD_momentum_lr_1e-03] Epoch [73/75] | Train Loss: 0.8471 | Train Acc: 69.96% | Test Loss: 0.9175 | Test Acc: 67.79% | 63.8s
+[SGD_momentum_lr_1e-03] Epoch [74/75] | Train Loss: 0.8462 | Train Acc: 70.11% | Test Loss: 1.0110 | Test Acc: 64.73% | 58.1s
+[SGD_momentum_lr_1e-03] Epoch [75/75] | Train Loss: 0.8423 | Train Acc: 70.20% | Test Loss: 1.2268 | Test Acc: 60.16% | 58.5s
+Saved results/checkpoints/SGD_momentum_lr_1e-03_final.pth
+
+======================================================================
+Experiment: Adam_lr_1e-03  (optimizer=Adam, lr=0.001)
+======================================================================
+[Adam_lr_1e-03] Epoch [1/75] | Train Loss: 1.6168 | Train Acc: 39.95% | Test Loss: 1.4592 | Test Acc: 46.29% | 61.5s
+[Adam_lr_1e-03] Epoch [2/75] | Train Loss: 1.3251 | Train Acc: 52.27% | Test Loss: 1.3837 | Test Acc: 51.45% | 61.5s
+[Adam_lr_1e-03] Epoch [3/75] | Train Loss: 1.2041 | Train Acc: 56.97% | Test Loss: 1.2949 | Test Acc: 53.66% | 61.6s
+[Adam_lr_1e-03] Epoch [4/75] | Train Loss: 1.1305 | Train Acc: 59.77% | Test Loss: 1.5180 | Test Acc: 49.29% | 62.0s
+[Adam_lr_1e-03] Epoch [5/75] | Train Loss: 1.0763 | Train Acc: 61.84% | Test Loss: 1.0871 | Test Acc: 60.73% | 61.7s
+[Adam_lr_1e-03] Epoch [6/75] | Train Loss: 1.0374 | Train Acc: 63.13% | Test Loss: 1.3972 | Test Acc: 53.59% | 61.4s
+[Adam_lr_1e-03] Epoch [7/75] | Train Loss: 1.0029 | Train Acc: 64.42% | Test Loss: 1.5256 | Test Acc: 49.73% | 59.0s
+[Adam_lr_1e-03] Epoch [8/75] | Train Loss: 0.9730 | Train Acc: 65.56% | Test Loss: 1.1306 | Test Acc: 60.80% | 58.3s
+[Adam_lr_1e-03] Epoch [9/75] | Train Loss: 0.9516 | Train Acc: 66.36% | Test Loss: 1.2323 | Test Acc: 57.30% | 58.3s
+[Adam_lr_1e-03] Epoch [10/75] | Train Loss: 0.9222 | Train Acc: 67.30% | Test Loss: 1.0389 | Test Acc: 64.06% | 58.5s
+[Adam_lr_1e-03] Epoch [11/75] | Train Loss: 0.9048 | Train Acc: 68.03% | Test Loss: 1.0275 | Test Acc: 64.93% | 59.0s
+[Adam_lr_1e-03] Epoch [12/75] | Train Loss: 0.8880 | Train Acc: 68.50% | Test Loss: 1.1145 | Test Acc: 62.26% | 60.9s
+[Adam_lr_1e-03] Epoch [13/75] | Train Loss: 0.8735 | Train Acc: 69.39% | Test Loss: 0.9472 | Test Acc: 66.93% | 61.6s
+[Adam_lr_1e-03] Epoch [14/75] | Train Loss: 0.8596 | Train Acc: 69.58% | Test Loss: 1.0511 | Test Acc: 64.32% | 61.5s
+[Adam_lr_1e-03] Epoch [15/75] | Train Loss: 0.8505 | Train Acc: 70.12% | Test Loss: 0.9486 | Test Acc: 67.16% | 61.4s
+[Adam_lr_1e-03] Epoch [16/75] | Train Loss: 0.8356 | Train Acc: 70.62% | Test Loss: 0.9198 | Test Acc: 67.94% | 61.7s
+[Adam_lr_1e-03] Epoch [17/75] | Train Loss: 0.8223 | Train Acc: 71.05% | Test Loss: 1.0918 | Test Acc: 63.27% | 62.1s
+[Adam_lr_1e-03] Epoch [18/75] | Train Loss: 0.8115 | Train Acc: 71.51% | Test Loss: 0.9555 | Test Acc: 67.68% | 61.8s
+[Adam_lr_1e-03] Epoch [19/75] | Train Loss: 0.8047 | Train Acc: 71.67% | Test Loss: 0.8878 | Test Acc: 69.12% | 61.8s
+[Adam_lr_1e-03] Epoch [20/75] | Train Loss: 0.7914 | Train Acc: 72.28% | Test Loss: 0.8162 | Test Acc: 71.07% | 61.8s
+[Adam_lr_1e-03] Epoch [21/75] | Train Loss: 0.7834 | Train Acc: 72.34% | Test Loss: 0.9322 | Test Acc: 68.69% | 63.1s
+[Adam_lr_1e-03] Epoch [22/75] | Train Loss: 0.7754 | Train Acc: 72.55% | Test Loss: 0.8988 | Test Acc: 69.66% | 60.4s
+[Adam_lr_1e-03] Epoch [23/75] | Train Loss: 0.7668 | Train Acc: 72.83% | Test Loss: 0.9374 | Test Acc: 68.01% | 59.4s
+[Adam_lr_1e-03] Epoch [24/75] | Train Loss: 0.7617 | Train Acc: 73.22% | Test Loss: 0.8605 | Test Acc: 69.58% | 59.1s
+[Adam_lr_1e-03] Epoch [25/75] | Train Loss: 0.7473 | Train Acc: 73.91% | Test Loss: 0.9316 | Test Acc: 67.33% | 59.0s
+[Adam_lr_1e-03] Epoch [26/75] | Train Loss: 0.7465 | Train Acc: 73.81% | Test Loss: 0.9047 | Test Acc: 68.66% | 58.8s
+[Adam_lr_1e-03] Epoch [27/75] | Train Loss: 0.7427 | Train Acc: 73.84% | Test Loss: 0.8389 | Test Acc: 70.69% | 59.2s
+[Adam_lr_1e-03] Epoch [28/75] | Train Loss: 0.7328 | Train Acc: 74.30% | Test Loss: 0.8251 | Test Acc: 71.69% | 59.1s
+[Adam_lr_1e-03] Epoch [29/75] | Train Loss: 0.7277 | Train Acc: 74.57% | Test Loss: 0.8815 | Test Acc: 70.20% | 58.6s
+[Adam_lr_1e-03] Epoch [30/75] | Train Loss: 0.7231 | Train Acc: 74.59% | Test Loss: 0.9702 | Test Acc: 67.22% | 58.5s
+[Adam_lr_1e-03] Epoch [31/75] | Train Loss: 0.7178 | Train Acc: 74.83% | Test Loss: 0.8932 | Test Acc: 69.02% | 58.5s
+[Adam_lr_1e-03] Epoch [32/75] | Train Loss: 0.7136 | Train Acc: 74.97% | Test Loss: 0.8641 | Test Acc: 70.44% | 58.6s
+[Adam_lr_1e-03] Epoch [33/75] | Train Loss: 0.7022 | Train Acc: 75.38% | Test Loss: 0.8821 | Test Acc: 70.15% | 60.6s
+[Adam_lr_1e-03] Epoch [34/75] | Train Loss: 0.7028 | Train Acc: 75.38% | Test Loss: 0.8083 | Test Acc: 72.04% | 61.7s
+[Adam_lr_1e-03] Epoch [35/75] | Train Loss: 0.6950 | Train Acc: 75.61% | Test Loss: 0.8097 | Test Acc: 71.42% | 61.8s
+[Adam_lr_1e-03] Epoch [36/75] | Train Loss: 0.6940 | Train Acc: 75.62% | Test Loss: 0.9810 | Test Acc: 66.89% | 61.8s
+[Adam_lr_1e-03] Epoch [37/75] | Train Loss: 0.6941 | Train Acc: 75.68% | Test Loss: 0.7854 | Test Acc: 72.72% | 61.6s
+[Adam_lr_1e-03] Epoch [38/75] | Train Loss: 0.6860 | Train Acc: 76.08% | Test Loss: 0.7955 | Test Acc: 72.25% | 61.7s
+[Adam_lr_1e-03] Epoch [39/75] | Train Loss: 0.6812 | Train Acc: 76.00% | Test Loss: 0.9030 | Test Acc: 70.15% | 61.6s
+[Adam_lr_1e-03] Epoch [40/75] | Train Loss: 0.6742 | Train Acc: 76.56% | Test Loss: 0.8175 | Test Acc: 72.39% | 61.5s
+[Adam_lr_1e-03] Epoch [41/75] | Train Loss: 0.6722 | Train Acc: 76.27% | Test Loss: 0.8265 | Test Acc: 72.24% | 61.4s
+[Adam_lr_1e-03] Epoch [42/75] | Train Loss: 0.6692 | Train Acc: 76.55% | Test Loss: 0.7821 | Test Acc: 73.18% | 61.6s
+[Adam_lr_1e-03] Epoch [43/75] | Train Loss: 0.6693 | Train Acc: 76.47% | Test Loss: 0.8074 | Test Acc: 72.33% | 61.8s
+[Adam_lr_1e-03] Epoch [44/75] | Train Loss: 0.6651 | Train Acc: 76.69% | Test Loss: 0.7810 | Test Acc: 72.91% | 61.5s
+[Adam_lr_1e-03] Epoch [45/75] | Train Loss: 0.6567 | Train Acc: 77.04% | Test Loss: 0.8272 | Test Acc: 71.63% | 62.0s
+[Adam_lr_1e-03] Epoch [46/75] | Train Loss: 0.6524 | Train Acc: 77.12% | Test Loss: 0.8231 | Test Acc: 71.69% | 61.8s
+[Adam_lr_1e-03] Epoch [47/75] | Train Loss: 0.6537 | Train Acc: 77.26% | Test Loss: 0.7669 | Test Acc: 73.84% | 62.1s
+[Adam_lr_1e-03] Epoch [48/75] | Train Loss: 0.6452 | Train Acc: 77.32% | Test Loss: 0.8838 | Test Acc: 70.98% | 59.7s
+[Adam_lr_1e-03] Epoch [49/75] | Train Loss: 0.6496 | Train Acc: 77.26% | Test Loss: 0.7636 | Test Acc: 74.06% | 58.5s
+[Adam_lr_1e-03] Epoch [50/75] | Train Loss: 0.6448 | Train Acc: 77.42% | Test Loss: 0.7601 | Test Acc: 74.18% | 58.5s
+[Adam_lr_1e-03] Epoch [51/75] | Train Loss: 0.6422 | Train Acc: 77.44% | Test Loss: 0.7282 | Test Acc: 74.78% | 58.3s
+[Adam_lr_1e-03] Epoch [52/75] | Train Loss: 0.6363 | Train Acc: 77.74% | Test Loss: 0.8176 | Test Acc: 72.28% | 58.5s
+[Adam_lr_1e-03] Epoch [53/75] | Train Loss: 0.6360 | Train Acc: 77.69% | Test Loss: 0.8136 | Test Acc: 73.15% | 60.1s
+[Adam_lr_1e-03] Epoch [54/75] | Train Loss: 0.6314 | Train Acc: 78.13% | Test Loss: 0.7663 | Test Acc: 74.46% | 63.3s
+[Adam_lr_1e-03] Epoch [55/75] | Train Loss: 0.6245 | Train Acc: 78.41% | Test Loss: 0.7782 | Test Acc: 73.66% | 63.3s
+[Adam_lr_1e-03] Epoch [56/75] | Train Loss: 0.6223 | Train Acc: 78.37% | Test Loss: 0.7968 | Test Acc: 73.31% | 62.0s
+[Adam_lr_1e-03] Epoch [57/75] | Train Loss: 0.6170 | Train Acc: 78.57% | Test Loss: 0.7686 | Test Acc: 74.03% | 61.2s
+[Adam_lr_1e-03] Epoch [58/75] | Train Loss: 0.6184 | Train Acc: 78.22% | Test Loss: 0.7160 | Test Acc: 75.55% | 59.5s
+[Adam_lr_1e-03] Epoch [59/75] | Train Loss: 0.6210 | Train Acc: 78.35% | Test Loss: 0.9124 | Test Acc: 69.37% | 58.6s
+[Adam_lr_1e-03] Epoch [60/75] | Train Loss: 0.6171 | Train Acc: 78.38% | Test Loss: 0.8803 | Test Acc: 71.02% | 58.4s
+[Adam_lr_1e-03] Epoch [61/75] | Train Loss: 0.6157 | Train Acc: 78.51% | Test Loss: 0.8556 | Test Acc: 71.68% | 58.5s
+[Adam_lr_1e-03] Epoch [62/75] | Train Loss: 0.6113 | Train Acc: 78.33% | Test Loss: 0.7294 | Test Acc: 74.81% | 58.5s
+[Adam_lr_1e-03] Epoch [63/75] | Train Loss: 0.6080 | Train Acc: 78.68% | Test Loss: 0.7732 | Test Acc: 73.10% | 59.8s
+[Adam_lr_1e-03] Epoch [64/75] | Train Loss: 0.6053 | Train Acc: 78.95% | Test Loss: 0.7388 | Test Acc: 75.25% | 61.4s
+[Adam_lr_1e-03] Epoch [65/75] | Train Loss: 0.6077 | Train Acc: 78.73% | Test Loss: 0.7751 | Test Acc: 73.24% | 60.5s
+[Adam_lr_1e-03] Epoch [66/75] | Train Loss: 0.6062 | Train Acc: 78.68% | Test Loss: 0.7746 | Test Acc: 74.08% | 63.6s
+[Adam_lr_1e-03] Epoch [67/75] | Train Loss: 0.6013 | Train Acc: 79.10% | Test Loss: 0.9300 | Test Acc: 71.12% | 60.1s
+[Adam_lr_1e-03] Epoch [68/75] | Train Loss: 0.5965 | Train Acc: 79.22% | Test Loss: 0.7477 | Test Acc: 74.43% | 58.7s
+[Adam_lr_1e-03] Epoch [69/75] | Train Loss: 0.5989 | Train Acc: 78.98% | Test Loss: 0.7567 | Test Acc: 74.29% | 58.5s
+[Adam_lr_1e-03] Epoch [70/75] | Train Loss: 0.5980 | Train Acc: 78.96% | Test Loss: 0.7984 | Test Acc: 73.13% | 59.4s
+[Adam_lr_1e-03] Epoch [71/75] | Train Loss: 0.5942 | Train Acc: 79.25% | Test Loss: 0.8520 | Test Acc: 71.29% | 59.6s
+[Adam_lr_1e-03] Epoch [72/75] | Train Loss: 0.5964 | Train Acc: 79.19% | Test Loss: 0.7958 | Test Acc: 73.90% | 58.8s
+[Adam_lr_1e-03] Epoch [73/75] | Train Loss: 0.5934 | Train Acc: 79.20% | Test Loss: 0.8465 | Test Acc: 71.57% | 58.7s
+[Adam_lr_1e-03] Epoch [74/75] | Train Loss: 0.5923 | Train Acc: 79.28% | Test Loss: 0.8377 | Test Acc: 72.68% | 58.5s
+[Adam_lr_1e-03] Epoch [75/75] | Train Loss: 0.5871 | Train Acc: 79.47% | Test Loss: 0.7920 | Test Acc: 73.23% | 57.7s
+Saved results/checkpoints/Adam_lr_1e-03_final.pth
+
+Done. Run `python plot_results.py` to create plots and the summary table.
