@@ -44,8 +44,8 @@ from model import ResNeXtCIFAR10
 
 # The assignment asks for 150 epochs per experiment. Because of the
 # compute/time budget on an Apple M4 laptop, the reported runs use
-# 60 epochs (pass --epochs 150 to run the full schedule).
-DEFAULT_EPOCHS = 60
+# 75 epochs (pass --epochs 150 to run the full schedule).
+DEFAULT_EPOCHS = 75
 BATCH_SIZE = 128
 WEIGHT_DECAY = 5e-4
 MOMENTUM = 0.9

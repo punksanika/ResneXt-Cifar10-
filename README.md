@@ -31,14 +31,14 @@ To speed things up, each image is decoded once and the whole dataset is kept on 
 |---|---|
 | Learning rates | 1e-3, 1e-5 |
 | Optimizers | SGD (no momentum), SGD + momentum 0.9, Adam |
-| Epochs | 60 per experiment (see note) |
+| Epochs | 75 per experiment (see note) |
 | Batch size | 128 |
 | Weight decay | 5e-4 |
 | Loss | Cross-entropy |
 
 That gives 6 experiments. Each one trains on the training folder and is evaluated on the test folder after every epoch.
 
-> **Note on epochs:** the assignment asks for 150 epochs. The 6 runs were trained on an Apple M4 laptop (MPS) at about 30 s per epoch, so 6 × 150 epochs (about 7.5 h) did not fit before the deadline, and 60 epochs per experiment were used. The code supports the full schedule: `python compare_experiments.py --epochs 150`.
+> **Note on epochs:** the assignment asks for 150 epochs. The 6 runs were trained on an Apple M4 laptop (MPS) at about 30 s per epoch, so 6 × 150 epochs (about 7.5 h) did not fit before the deadline, and 75 epochs per experiment were used. The code supports the full schedule: `python compare_experiments.py --epochs 150`.
 
 ## How to run
 
@@ -46,7 +46,7 @@ That gives 6 experiments. Each one trains on the training folder and is evaluate
 pip install torch torchvision matplotlib numpy pillow
 
 # all 6 experiments (two parallel streams), then plots
-bash run_all.sh 60          # or: python compare_experiments.py --epochs 150
+bash run_all.sh 75          # or: python compare_experiments.py --epochs 150
 
 # plots + summary table only
 python plot_results.py
